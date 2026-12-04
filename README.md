@@ -16,13 +16,13 @@ The platform aims to analyze legal agreements, identify potentially risky clause
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 
 Organizations spend hours manually reviewing vendor agreements, legal contracts, and compliance documents to identify potential risks and policy violations.
 
 FinePrint AI aims to simplify this process by automating document analysis and comparing contractual clauses against predefined company policy playbooks.
 
-## ✨ Planned Features
+## Planned Features
 
 - **Multi-Document Analysis:** Process contracts and internal policy documents.
 - **Hybrid RAG:** Combine semantic vector search with BM25 keyword retrieval.
@@ -34,7 +34,7 @@ FinePrint AI aims to simplify this process by automating document analysis and c
 
 ---
 
-## 🧠 System Architecture
+## System Architecture
 
 The planned workflow:
 
@@ -49,7 +49,7 @@ The planned workflow:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Technologies |
 |---|---|
