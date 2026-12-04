@@ -1,0 +1,102 @@
+[
+  {
+    "rule_id": "PAY-001",
+    "category": "Payment",
+    "jurisdiction": "India",
+    "severity": "High",
+    "policy_title": "Payment Due Date",
+    "standard_wording": "Payments must be made within 30 days of receiving a valid invoice.",
+    "rationale": "Long payment cycles can negatively affect cash flow.",
+    "fallback_position": "A maximum payment period of 45 days may be accepted with approval."
+  },
+  {
+    "rule_id": "PAY-002",
+    "category": "Payment",
+    "jurisdiction": "Global",
+    "severity": "Medium",
+    "policy_title": "Late Payment Interest",
+    "standard_wording": "Late payment interest must not exceed 1% per month.",
+    "rationale": "Excessive interest increases financial exposure.",
+    "fallback_position": "A reasonable lower rate may be negotiated."
+  },
+  {
+    "rule_id": "SEC-001",
+    "category": "Data Protection",
+    "jurisdiction": "India",
+    "severity": "High",
+    "policy_title": "Data Breach Notification",
+    "standard_wording": "The vendor must notify the company within 24 hours of discovering a personal data breach.",
+    "rationale": "Delayed notification can prevent timely incident response.",
+    "fallback_position": "A maximum of 48 hours may be considered with approval."
+  },
+  {
+    "rule_id": "SEC-002",
+    "category": "Data Protection",
+    "jurisdiction": "Global",
+    "severity": "High",
+    "policy_title": "Subprocessor Approval",
+    "standard_wording": "The vendor must obtain prior written approval before appointing subprocessors.",
+    "rationale": "Unauthorized subprocessors introduce security and privacy risks.",
+    "fallback_position": "A documented notification and objection process may be considered."
+  },
+  {
+    "rule_id": "LIA-001",
+    "category": "Liability",
+    "jurisdiction": "Global",
+    "severity": "High",
+    "policy_title": "Liability Cap",
+    "standard_wording": "The liability cap should be at least equal to the total fees paid or payable during the preceding 12 months.",
+    "rationale": "An excessively low liability cap may leave the company under-protected.",
+    "fallback_position": "A six-month fee cap may be accepted for low-risk engagements with approval."
+  },
+  {
+    "rule_id": "TER-001",
+    "category": "Termination",
+    "jurisdiction": "Global",
+    "severity": "Medium",
+    "policy_title": "Termination for Convenience",
+    "standard_wording": "The company must have the right to terminate the agreement with 30 days' written notice.",
+    "rationale": "This provides flexibility when business requirements change.",
+    "fallback_position": "A 15-day notice period may be accepted."
+  },
+  {
+    "rule_id": "IP-001",
+    "category": "Intellectual Property",
+    "jurisdiction": "Global",
+    "severity": "High",
+    "policy_title": "Ownership of Deliverables",
+    "standard_wording": "Intellectual property rights in custom deliverables created specifically for the company must be assigned to the company upon payment.",
+    "rationale": "The company needs sufficient ownership rights to use its commissioned deliverables.",
+    "fallback_position": "A perpetual, irrevocable, worldwide license may be accepted where assignment is not feasible."
+  },
+  {
+    "rule_id": "CON-001",
+    "category": "Confidentiality",
+    "jurisdiction": "Global",
+    "severity": "High",
+    "policy_title": "Confidential Information Protection",
+    "standard_wording": "Both parties must protect confidential information using reasonable security measures and restrict access to authorized personnel.",
+    "rationale": "Insufficient confidentiality obligations can expose sensitive business information.",
+    "fallback_position": "Equivalent contractual security protections may be accepted."
+  },
+  {
+    "rule_id": "IND-001",
+    "category": "Indemnification",
+    "jurisdiction": "Global",
+    "severity": "High",
+    "policy_title": "Intellectual Property Indemnity",
+    "standard_wording": "The vendor must indemnify the company against third-party intellectual property infringement claims arising from vendor deliverables.",
+    "rationale": "This protects the company from certain third-party infringement claims.",
+    "fallback_position": "Reasonable exclusions for customer modifications and unauthorized combinations may be accepted."
+  },
+  {
+    "rule_id": "GOV-001",
+    "category": "Governing Law",
+    "jurisdiction": "India",
+    "severity": "Medium",
+    "policy_title": "Governing Law",
+    "standard_wording": "Agreements with Indian vendors should ordinarily be governed by Indian law.",
+    "rationale": "A familiar legal framework can reduce uncertainty and simplify dispute handling.",
+    "fallback_position": "Another jurisdiction may be accepted after legal review."
+  }
+]
